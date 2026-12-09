@@ -117,7 +117,7 @@ header {
 /* Skills Section - CSS Grid */
 .skills-container {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 20px;
 }
 
@@ -126,6 +126,11 @@ header {
     padding: 25px;
     border-radius: 10px;
     box-shadow: 0 3px 10px #00000015;
+    transition: 0.3s;
+}
+
+.skill-card:hover, .project-card:hover {
+    transform:translateY(-4px);
 }
 
 .skill-card h3 {
@@ -144,6 +149,7 @@ header {
     padding: 25px;
     border-radius: 10px;
     box-shadow: 0 3px 10px #00000015;
+    transition: 0.3s;
 }
 
 .project-card h3 {

@@ -1,1 +1,1 @@
-My simple portfolio which shows what languages and projects I have worked on and my skills.
+I am a 5th semseter BCT group B student(THA081BCT030). My repo is about my web application programming subject lab  tasks and assignments.
